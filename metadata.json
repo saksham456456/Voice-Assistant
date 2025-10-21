@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Multilingual Voice Assistant",
+  "description": "A voice assistant that can converse in multiple languages, powered by the Gemini Live API for real-time, human-like voice interactions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
